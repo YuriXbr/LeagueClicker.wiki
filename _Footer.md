@@ -1,0 +1,1 @@
+Next page: https://github.com/YuriXbr/LeagueClicker/wiki/First-Steps
